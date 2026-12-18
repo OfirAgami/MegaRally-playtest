@@ -1,0 +1,33 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="934" height="441" viewBox="-2 -1 934 441" role="img" aria-labelledby="title">
+  <title id="title">Mega Rally</title>
+  <defs>
+    <path id="silhouette" d="M149 10H789L802 25 818 180H907L920 195 813 301 788 377H720L668 429H146L163 377H22L9 362 68 180H94Z"/>
+  </defs>
+  <g id="outline" fill="#07172b" stroke-linejoin="round">
+    <use xlink:href="#silhouette" stroke="#07172b" stroke-width="18"/>
+    <use xlink:href="#silhouette" stroke="#fff4dc" stroke-width="13"/>
+    <use xlink:href="#silhouette"/>
+  </g>
+  <g id="depth" fill="#ee1626">
+    <path d="M789 10L802 25 818 180H116L104 168H805Z"/>
+    <path d="M9 362H779L802 285 907 180 920 195 813 301 788 377H22Z"/>
+  </g>
+  <g id="mega" fill="#ee1626" fill-rule="evenodd" transform="matrix(1 0 -.32 1 158 24)">
+    <path id="M" d="M0 132V0H55L87 51 119 0H174V132H125V66L87 123 49 66V132Z"/>
+    <path id="E" d="M189 0H318V34H237V52H305V80H237V98H318V132H189Z"/>
+    <path id="G" d="M481 0V34H392Q382 34 382 44V88Q382 98 392 98H435V80H405V52H481V132H365Q333 132 333 100V32Q333 0 365 0Z"/>
+    <path id="A-top" d="M493 132L545 0H621L673 132H620L612 108H554L546 132ZM564 77H602L583 29Z"/>
+  </g>
+  <g id="rally" fill="#fff4dc" fill-rule="evenodd" transform="matrix(1 0 -.32 1 77 192)">
+    <path id="R" d="M0 156V0H134Q168 0 168 33V66Q168 96 136 96H123L172 156H105L57 93V156ZM57 39V70H102Q112 70 112 60V49Q112 39 102 39Z"/>
+    <path id="A-bottom" d="M184 156L243 0H321L380 156H321L311 126H253L243 156ZM261 90H303L282 34Z"/>
+    <path id="L1" d="M393 0H450V112H522V156H393Z"/>
+    <path id="L2" d="M535 0H592V112H664V156H535Z"/>
+    <path id="Y" d="M605 0H672L707 56 742 0H809L737 100V156H677V100Z"/>
+  </g>
+  <g id="finish" transform="matrix(1 0 -.32 1 171 385)">
+    <path fill="#fff4dc" d="M0 18H21V36H0ZM21 0H42V18H21ZM42 18H63V36H42ZM63 0H84V18H63ZM84 18H105V36H84ZM105 0H126V18H105Z"/>
+    <path fill="#fff4dc" d="M136 0H528L518 15H136Z"/>
+    <path fill="#ee1626" d="M136 21H514L504 36H136Z"/>
+  </g>
+</svg>

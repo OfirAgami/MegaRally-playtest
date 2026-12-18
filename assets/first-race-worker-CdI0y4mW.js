@@ -1,1 +1,0 @@
-const e=import(`./first-race-timing-B73_lbcG.js`);let t;self.onmessage=async({data:n})=>{try{t??=fetch(n.policyUrl).then(e=>e.json());let[{timeFirstRace:r},i]=await Promise.all([e,t]);self.postMessage({key:n.key,times:r(n.route,i)})}catch(e){self.postMessage({key:n.key,error:String(e)})}};
