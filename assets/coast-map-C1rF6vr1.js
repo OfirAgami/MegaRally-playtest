@@ -1,9 +1,0 @@
-import{F as e,N as t,Y as n,lt as r,st as i,ut as a}from"./ftue-course-B1BamOQj.js";import{i as o}from"./terrain-C7lBSqhO.js";var s=e=>e.map((e,t)=>`${t?`L`:`M`}${e.x.toFixed(1)},${e.z.toFixed(1)}`).join(` `);function c(c,l){c.setAttribute(`viewBox`,e.join(` `));let u=document.createElement(`canvas`);u.width=a.width,u.height=a.height;let d=u.getContext(`2d`),f=d.createImageData(a.width,a.height);for(let e=0;e<i.length;e++){let t=a.bounds[0]+e%a.width*a.step,i=a.bounds[1]+Math.floor(e/a.width)*a.step,s=o(t,i),c=r(e),l=c===1&&s<=0||c>1||s<0||n(t,i)!==void 0?[43,139,154]:[112+s*.8,143+s*.32,93+s*.45];f.data.set([...l,255],e*4)}d.putImageData(f,0,0),c.innerHTML=`<rect x="${e[0]}" y="${e[1]}" width="${e[2]}" height="${e[3]}" fill="#27646b"/>
-    <image href="${u.toDataURL()}" x="${e[0]}" y="${e[1]}" width="${e[2]}" height="${e[3]}"/>
-    ${a.cliffs.map(e=>`<path d="M${e.crest.map(e=>e.join(`,`)).join(`L`)}" fill="none" stroke="#c0b086" stroke-width="3"/>`).join(``)}
-    ${l.roads.map(e=>`<path d="${s(e.samples)}" fill="none" class="map-road" stroke="#e1d6b8" stroke-width="10"/>`).join(``)}
-    ${t.map(e=>`<circle data-stop="${e.id}" cx="${e.x}" cy="${e.z}" r="13" fill="${e.color}"/><text data-stop="${e.id}" x="${e.x+20}" y="${e.z-20}">${e.id}</text>`).join(``)}
-    <text class="landmark" x="-610" y="-160" text-anchor="middle">GROVE</text><text class="landmark" x="-220" y="-370" text-anchor="middle">QUARRY</text>
-    <text class="landmark" x="75" y="-570" text-anchor="middle">COVE</text><text class="landmark" x="390" y="-410" text-anchor="middle">FORT</text>
-    <text class="landmark" x="40" y="25" text-anchor="middle">BAY</text>
-    <path id="player-marker" d="M0,-22 L14,18 L0,10 L-14,18 Z" fill="#fff8da" stroke="#183c46" stroke-width="3"/>`}export{s as n,c as t};
